@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1175" viewBox="0 0 1000 1175" role="img" aria-label="Illustrated placeholder portrait for SAMI AHMED">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#242322"/><stop offset=".52" stop-color="#111111"/><stop offset="1" stop-color="#080808"/></linearGradient>
+    <radialGradient id="glow" cx="50%" cy="32%" r="62%"><stop stop-color="#a18b70" stop-opacity=".38"/><stop offset="1" stop-color="#a18b70" stop-opacity="0"/></radialGradient>
+    <linearGradient id="skin" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d3b7a1"/><stop offset=".52" stop-color="#9a7966"/><stop offset="1" stop-color="#58483e"/></linearGradient>
+    <linearGradient id="shirt" x1="0" y1="0" x2="0.9" y2="1"><stop stop-color="#454342"/><stop offset=".5" stop-color="#1d1d1c"/><stop offset="1" stop-color="#090909"/></linearGradient>
+    <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".72" numOctaves="2" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncA type="table" tableValues="0 .11"/></feComponentTransfer></filter>
+  </defs>
+  <rect width="1000" height="1175" fill="url(#bg)"/><rect width="1000" height="1175" fill="url(#glow)"/>
+  <g opacity=".22" fill="none" stroke="#a18b70" stroke-width="2"><circle cx="500" cy="430" r="295"/><circle cx="500" cy="430" r="325" stroke-dasharray="3 16"/><path d="M80 180 L920 995 M930 160 L70 1000" opacity=".35"/></g>
+  <g opacity=".22" stroke="#d8d0c8" stroke-width="2"><path d="M80 1040 L310 900 M720 170 L910 50 M95 275 L215 205"/><path d="M120 1090 L260 1004 M760 1030 L930 925"/></g>
+  <path d="M800 410 L800 990" stroke="#bca486" stroke-width="18" opacity=".42"/><path d="M770 465 L830 465 M770 510 L830 510 M770 555 L830 555" stroke="#d8c7ae" stroke-width="4" opacity=".6"/>
+  <ellipse cx="500" cy="1085" rx="330" ry="55" fill="#000" opacity=".65"/>
+  <path d="M260 1110 C275 850 370 770 500 760 C635 770 730 850 745 1110 Z" fill="url(#shirt)" stroke="#66533e" stroke-width="5"/>
+  <path d="M420 790 L420 690 L580 690 L580 790" fill="url(#skin)"/>
+  <path d="M365 400 C365 270 420 205 510 205 C610 205 655 285 645 420 L620 565 C600 655 555 710 500 710 C440 710 390 650 375 560 Z" fill="url(#skin)" stroke="#d1b5a0" stroke-opacity=".28" stroke-width="4"/>
+  <path d="M345 350 C330 220 420 145 520 145 C640 145 690 240 675 370 L635 322 C600 300 585 255 555 230 C510 286 430 285 380 350 Z" fill="#090909" stroke="#34302e" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M352 322 C303 237 350 158 430 145 C388 213 417 260 447 285 Z" fill="#151311"/><path d="M626 321 C690 245 664 170 608 145 C650 220 616 272 590 294 Z" fill="#151311"/>
+  <path d="M382 425 C410 405 445 405 466 418 M535 418 C562 402 600 404 623 426" stroke="#332722" stroke-width="12" stroke-linecap="round" fill="none"/>
+  <path d="M405 458 C425 445 446 445 462 457 M540 457 C557 444 581 445 597 458" stroke="#1c1716" stroke-width="8" stroke-linecap="round" fill="none"/>
+  <path d="M500 465 L482 545 L512 552" fill="none" stroke="#654d41" stroke-width="9" stroke-linecap="round"/>
+  <path d="M452 610 C480 630 520 632 550 607" fill="none" stroke="#3b2824" stroke-width="10" stroke-linecap="round"/>
+  <path d="M375 505 C350 480 340 520 362 552 M635 505 C660 480 670 520 648 552" fill="url(#skin)" stroke="#8f6f5e" stroke-width="5"/>
+  <path d="M420 790 L500 900 L580 790" fill="none" stroke="#a18b70" stroke-width="7" opacity=".75"/>
+  <path d="M500 900 L500 1110" stroke="#a18b70" stroke-width="3" opacity=".3"/>
+  <rect width="1000" height="1175" filter="url(#grain)" opacity=".34"/>
+  <rect x="22" y="22" width="956" height="1131" fill="none" stroke="#a18b70" stroke-opacity=".5" stroke-width="2"/>
+  <text x="58" y="78" fill="#e9e2dc" font-family="Arial,sans-serif" font-size="23" letter-spacing="7" opacity=".78">MANHOSH / BASS GUITARIST</text>
+  <text x="58" y="1110" fill="#f4eee8" font-family="Arial,sans-serif" font-size="32" letter-spacing="8">SAMI AHMED</text>
+  <text x="942" y="1110" text-anchor="end" fill="#a18b70" font-family="Arial,sans-serif" font-size="19" letter-spacing="4">PLACEHOLDER</text>
+</svg>

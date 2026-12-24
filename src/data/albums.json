@@ -1,0 +1,34 @@
+[
+  {
+    "id": "mohasunno",
+    "slug": "mohasunno",
+    "title": "মহাশূন্য",
+    "year": "2025",
+    "eyebrow": "শূন্যতায় বোনা প্রথম অ্যালবাম",
+    "description": "অসীম শূন্যতা, নীরবতা আর তারার ভিড়ে হারিয়ে যাওয়ার এক সুরেলা যাত্রা",
+    "albumCover" :"/images/albums/manhosh-mohasunno-album.jpeg",
+    "color": "#655044",
+    "number": "01"
+  },
+  {
+    "id": "mrittutolir-sohor",
+    "slug": "mrittutolir-sohor",
+    "title": "মৃত্যুতলির শহর",
+    "year": "2025",
+    "eyebrow": "হাহাকার ও ছায়ার উপাখ্যান",
+    "description": "অন্ধকার গলি, হাহাকার আর ধূসর স্মৃতির বুকে জেগে থাকা এক বিষণ্ণ শহরের গল্প",
+    "albumCover" :"/images/albums/manhosh-mrittutolir-sohor-album.webp",
+    "color": "#42505b",
+    "number": "02"
+  },
+  {
+    "id": "letters-to-the-night",
+    "slug": "letters-to-the-night",
+    "title": "Letters to the Night",
+    "year": "2024",
+    "eyebrow": "THE EARLY SESSIONS",
+    "description": "Small thoughts written after midnight, played a little too loud.",
+    "color": "#555044",
+    "number": "03"
+  }
+]

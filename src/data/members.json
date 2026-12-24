@@ -1,0 +1,38 @@
+[
+  {
+    "id": "mijan",
+    "name": "Mijanur Rahaman Munna",
+    "role": "Lead Vocalist",
+    "image": "/images/members/Mijanur-Rahaman-Munna.jpg",
+    "instagram": "https://www.instagram.com/its_kaaleshi_mijan/",
+    "email": "mijan@manhos.band",
+    "note": "Bringing emotions to life through powerful vocals and captivating melodies"
+  },
+  {
+    "id": "saif",
+    "name": "Muhammed Saif",
+    "role": "Lead Guitarist",
+    "image": "/images/members/Muhammed-Saif.jpg",
+    "instagram": "https://www.instagram.com/saiif_ish/",
+    "email": "saif@manhosh.band",
+    "note": "Creating unforgettable melodies and shaping the band's sound through expressive guitar solo"
+  },
+  {
+    "id": "shourob",
+    "name": "Shourobul Mowla Azad",
+    "role": "Writer & Guitarist",
+    "image": "/images/members/Shourobul-Mowla-Azad.jpg",
+    "instagram": "https://www.instagram.com/shourobulmowla/",
+    "email": "shourob@manhosh.band",
+    "note": "Crafting melodies, writing lyrics, and bringing musical ideas to life through guitar"
+  },
+  {
+    "id": "rahat",
+    "name": "Not Choose",
+    "role": "Drummer",
+    "image": "/images/members/rahat.svg",
+    "instagram": "https://instagram.com/",
+    "email": "noone@manhosh.band",
+    "note": "Rhythm, pulse & controlled chaos"
+  }
+]
