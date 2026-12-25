@@ -214,7 +214,7 @@
 "বলো কোন পথে তুমি যাবে?",
 "সাড়া দাও সাড়া দাও সাড়া দাও..."
     ],
-    "audio": null
+    "audio": "/music/noroknogori-mohasunno.mp3"
   },
   {
     "slug": "sohorer-rasta",
@@ -679,7 +679,7 @@
               "কেন তুমি উদাসীন?",
               "কেন তুমি উদাসীন"
     ],
-    "audio": null
+    "audio": "/music/udasin-mrittutolir-sohor.mp3"
   },
   {
     "slug": "tumi-pori",
