@@ -20,15 +20,5 @@
     "albumCover" :"/images/albums/manhosh-mrittutolir-sohor-album.webp",
     "color": "#42505b",
     "number": "02"
-  },
-  {
-    "id": "letters-to-the-night",
-    "slug": "letters-to-the-night",
-    "title": "Letters to the Night",
-    "year": "2024",
-    "eyebrow": "THE EARLY SESSIONS",
-    "description": "Small thoughts written after midnight, played a little too loud.",
-    "color": "#555044",
-    "number": "03"
   }
 ]

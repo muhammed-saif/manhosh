@@ -57,7 +57,7 @@ export default function Home() {
             <SectionHeading eyebrow="THE PEOPLE BEHIND THE NOISE" title="Meet the band." description="Four different energies. One shared frequency." />
             <Link to="/about" className="text-link md:mb-1">Our story <ArrowUpRight size={16} /></Link>
           </div>
-          <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
             {members.map((member) => <MemberCard key={member.id} member={member} />)}
           </div>
         </div>

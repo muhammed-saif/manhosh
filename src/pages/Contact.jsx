@@ -4,9 +4,9 @@ import SectionHeading from '../components/SectionHeading.jsx';
 
 const channels = [
   { name: 'YouTube', handle: '@manhoshband', detail: 'Music videos & live sessions', href: 'https://youtube.com/', icon: Youtube },
-  { name: 'Facebook', handle: 'Manhosh', detail: 'News, updates & announcements', href: 'https://facebook.com/', icon: Facebook },
-  { name: 'Instagram', handle: '@manhosh.band', detail: 'Behind the scenes & moments', href: 'https://instagram.com/', icon: Instagram },
-  { name: 'Email', handle: 'hello@manhosh.band', detail: 'Bookings, press & collaborations', href: 'mailto:hello@manhosh.band', icon: Mail },
+  { name: 'Facebook', handle: 'Manhosh', detail: 'News, updates & announcements', href: 'https://www.facebook.com/profile.php?id=61597694464362https://facebook.com/', icon: Facebook },
+  { name: 'Instagram', handle: '@manhosh.band', detail: 'Behind the scenes & moments', href: 'https://www.instagram.com/manhosh_03_00/', icon: Instagram },
+  { name: 'Email', handle: 'official@manhosh.band', detail: 'Bookings, press & collaborations', href: 'official@manhosh.band', icon: Mail },
 ];
 
 export default function Contact() {

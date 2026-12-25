@@ -14,7 +14,7 @@ export default function Albums() {
         <p className="mt-5 max-w-xl text-sm leading-7 text-muted sm:text-base">A growing collection of sounds, moments and memories. Choose a record to explore its tracks and lyrics.</p>
       </section>
       <section className="section-wrap pt-4">
-        <div className="grid gap-7 md:grid-cols-2 lg:grid-cols-3">
+        <div className="grid gap-7 md:grid-cols-2 lg:grid-cols-2 ">
           {albums.map((album) => {
             const count = songs.filter((song) => song.albumId === album.id).length;
             return (
